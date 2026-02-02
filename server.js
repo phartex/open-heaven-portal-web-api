@@ -7,6 +7,10 @@ const app = express();
 // ✅ Use platform-provided PORT, fallback for local dev
 const PORT = process.env.PORT || 3000;
 
+app.listen(PORT, '0.0.0.0', () => {
+    console.log(`Server is running on port ${PORT}`);
+});
+
 // Enable CORS
 app.use(cors());
 
